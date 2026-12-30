@@ -17,7 +17,8 @@ Men **DriftHorizon** ni yasayapman: o'zbek tilidagi 3D drift o'yini. Yolg'iz yok
 🚗 11 ta mashina · 🗺️ 8 ta xarita · 👥 8 kishigacha · 🏆 reyting va klublar · 📸 foto rejim
 
 <p align="center">
-  <a href="https://github.com/xmamurowv/drifthorizon"><img src="https://img.shields.io/badge/O'yinni_ko'rish-e5176c?style=for-the-badge&logo=github&logoColor=white" alt="O'yinni ko'rish"></a>
+  <a href="https://github.com/xmamurowv/drifthorizon/releases/latest"><img src="https://img.shields.io/badge/Yuklab_olish-e5176c?style=for-the-badge&logo=github&logoColor=white" alt="Yuklab olish"></a>
+  <a href="https://github.com/xmamurowv/drifthorizon"><img src="https://img.shields.io/badge/O'yinni_ko'rish-2b1a4d?style=for-the-badge&logo=github&logoColor=white" alt="O'yinni ko'rish"></a>
 </p>
 
 ## 🛠️ Nimalar bilan yasalgan
